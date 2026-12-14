@@ -1,0 +1,6 @@
+{
+  "name": "Prime Faithful Limited",
+  "description": "Independent iOS App Studio & Publisher on the Apple App Store with dedicated per-app Privacy Policies.",
+  "permissions": [],
+  "capabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
